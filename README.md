@@ -6,19 +6,9 @@ This repository is designed for practicing GitHub Actions CI/CD with a Java back
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    User["User / Employee"] --> Frontend["React + Vite Frontend"]
-    Frontend -->|HTTP JSON API| Backend["Spring Boot REST API"]
-    Backend --> Repository["Spring Data JPA Repository"]
-    Repository --> Database["H2 In-Memory Database"]
-    Backend --> Health["Spring Boot Actuator Health"]
+![Employee Service Backend architecture diagram](docs/architecture-diagram.svg)
 
-    GitHub["GitHub Repository"] --> Actions["GitHub Actions"]
-    Actions --> Build["Maven Build"]
-    Actions --> Tests["Tests / Validation"]
-    Actions --> Deploy["Azure App Service Deployment"]
-```
+The deployment lane shows the intended GitHub Actions and Azure App Service flow. No workflow file is committed in this backend repository yet.
 
 ## Tech Stack
 
@@ -154,4 +144,3 @@ Frontend repository:
 ```text
 employee-service-frontend-azapp
 ```
-
